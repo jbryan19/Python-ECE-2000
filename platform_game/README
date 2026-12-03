@@ -1,0 +1,14 @@
+To start the game run the following script in the terminal:
+
+./run_game.sh
+
+The game is pretty simple, you start at the bottom and need to jump to the top. 
+The game goes up to 80 meters, you can see you current height in the top bar H:XX as well as you jump power P:XX%. 
+Jump power controls how far your jump goes and the joy stick controls the direction. 
+When you move the joystick your character will jump in that direction with whatever power is set prior to the jump.
+The game will keep going until you make it to the last platform at 80m. You can't die or game over, you just fall down.
+You can cancel the game by pressing ctrl+c in the terminal.
+You will also need I2C, SPI and virtual enviroments enabled on your device.
+The run_game.sh script will activate the enviroment and run the play_game.py file to start the game.
+
+Good Luck and Enjoy
