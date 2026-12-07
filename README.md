@@ -17,7 +17,7 @@ Hardware setup
   Connect the MCP3008 to the Raspberry Pi using SPI.
   Connect the ADS1115 and OLED display to the Raspberry Pi using I²C.
   Make sure all components share a common ground and have the appropriate power connections.
-
+  
 Software setup
   Install Raspberry Pi OS and Python.
   Enable SPI and I²C using the Raspberry Pi configuration settings.
@@ -26,6 +26,8 @@ Software setup
   Navigate to the platform_game directory. 
   cd ~/platform_game
   Run ./run_game.sh to launch the game.
+  
+![](platform_game/Platform%20Game%20Workflow%20Diagram.jpg)
 
 Required Python libraries
   spidev
